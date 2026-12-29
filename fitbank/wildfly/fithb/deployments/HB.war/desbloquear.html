@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta charset="UTF-8" />
+        <meta http-equiv="Cache-Control" content="no-cache" />
+        <title>Desbloqueo Usuario</title>
+        <link rel="stylesheet" href="css/mensajes.css" type="text/css" />
+        <script src="js/lib/prototype.js" type="text/javascript"></script>
+        <script src="js/include.js?fitbank.desbloquear,lib.css3hacks" type="text/javascript"></script>
+    </head>
+    <body onunload="/* Necesario para forzar recarga */">
+        <h1>Desbloqueo de Usuario</h1>
+		<p>Por favor responda a las siguientes preguntas de seguridad para desbloquear su usuario:</p>
+        <form id="desbloquear" autocomplete="off" action="">
+            <input type="text" id="usuario" autocomplete="off" style="display: none"/>
+            <label class="labelPregunta"></label>
+            <input type="text" name="respuestas" autocomplete="off"/>
+            <label class="labelPregunta"></label>
+            <input type="text" name="respuestas" autocomplete="off"/>
+            <label class="labelPregunta"></label>
+            <input type="text" name="respuestas" autocomplete="off"/>
+            <input type="submit" value="Desbloquear"/>
+        </form>
+    </body>
+</html>

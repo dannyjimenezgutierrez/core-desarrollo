@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta charset="UTF-8" />
+        <meta http-equiv="Cache-Control" content="no-cache" />
+        <meta name="viewport" content="width=device-width, user-scalable=no" />
+        <title>Entorno FitBank</title>
+        <link rel="stylesheet" href="css/main.css" type="text/css" />
+        <link rel="stylesheet" href="css/mobile.css" type="text/css" />
+        <script src="js/lib/prototype.js" type="text/javascript"></script>
+        <script src="js/include.js?fitbank.config,fitbank.mobile,fitbank.client-override" type="text/javascript"></script>
+    </head>
+    <body class="entorno holo holo-light" onunload="/* Necesario para forzar recarga */" style="background-image: none">
+
+        <div class="snap-drawers">
+            <div class="snap-drawer snap-drawer-left">
+                <div id="menu-rapido"></div>
+            </div>
+        </div>
+
+        <div class="oculto">
+            <div id="cc"></div>
+            <div id="entorno-informacion"></div>
+            <div id="entorno-barra-version"></div>
+        </div>
+
+        <div id="entorno-barra" class="holo-action-bar">
+            <h1><a href="#" id="showLeft" class="holo-drawer"><img src="img/logo.png" /></a></h1>
+            <ul class="holo-action-buttons">
+                <li><a id="quickMenu" class="holo-search" title="Search" style="display: none;">Q</a></li>
+                <li><a id="overflow" class="holo-action-overflow">Ξ</a></li>
+            </ul>
+        </div>
+
+        <div id="content" class="snap-content">
+            <div id="entorno-formulario"></div>
+        </div>
+
+        <div id="overflow-menu" style="display: none">
+            <ul id="entorno-barra-botones"></ul>
+        </div>
+
+        <div id="entorno-estatus">
+            <div id="entorno-estatus-contenido"></div>
+            <span id="entorno-transaccion" style="display: none">
+                <span id="entorno-lista-formularios"></span>
+                <input id="entorno-pt" autocomplete="off" tabindex="0" />
+            </span>
+        </div>
+
+        <div class="holo-action-bar" id="entorno-teclas" style="display: none;"></div>
+
+        <div id="entorno-barra-menu" style="display: none"></div>
+
+    </body>
+</html>

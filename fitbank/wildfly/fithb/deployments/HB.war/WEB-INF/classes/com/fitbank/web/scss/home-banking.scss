@@ -1,0 +1,181 @@
+@CHARSET "UTF-8";
+@import "variables";
+
+#entorno-estatus {
+    bottom: 0;
+}
+
+#cc {
+    width: 170px;
+    height: 55px;
+    padding: 4px 2px 0px 2px;
+    background-image: $logo;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+}
+
+#cc > div {
+    display: none;
+}
+
+.nav > li.list-item > a {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#entorno-login-mensajes {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    padding: 1px 0px 1px 5px;
+    background: $colorSecundario;
+    border: 2px solid #699;
+    box-shadow: #666 0px -5px 15px 0px;
+}
+
+#entorno-login-anterior {
+    float: left;
+}
+
+#entorno-login-actual {
+    float:right;
+    padding-right: 10px;
+}
+
+#entorno-login-information {
+    position: relative;
+    padding: 1px 0px 1px 5px;
+    background: $colorSecundario;
+    border: 2px solid #699;
+    box-shadow: #666 0px 5px 15px 0px;
+}
+
+#entorno-reloj {
+    float: right;
+    padding: 5px;
+    position: relative;
+    font-weight: bold;
+    border-left: 2px solid #699;
+}
+
+#entorno-formulario {
+    max-width: 1000px;
+    max-height: 575px;
+    margin: 10px 0px;
+    display: table;
+    clear: both;
+}
+
+.entorno-login-label {
+    font-size: x-small;
+    font-weight: bolder;
+    color: white;
+    display: inline-block;
+}
+
+.entorno-login-input {
+    font-size: xx-small;
+    font-weight: normal;
+    color: white;
+    border: none;
+    padding: 0px 5px;
+    display: inline-block;
+    background-color: transparent;
+}
+
+.boton-nueva, .boton-ayuda, .boton-version, .boton-manual_tecnico {
+    display: none;
+}
+
+.entorno-formulario-titulo {
+    padding: 5px;
+    background: #ddd;
+    text-align: center;
+    box-shadow: #666 0 0 15px;
+    border-radius: 0 0 15px 0;
+    margin-top: -10px;
+    min-width: 920px;
+}
+
+table.criteria-group, table.column-group, table.table-group {
+    margin: 0px;
+}
+
+button.previous {
+    width: 16px;
+    height: 16px;
+    background-image: url(/HB/img/formularios/anterior.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+button.next {
+    width: 16px;
+    height: 16px;
+    background-image: url(/HB/img/formularios/siguiente.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+button.pdf {
+    height: 32px;
+    width: 32px;
+    background-image: url(/HB/img/hb/pdf.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+button.xls {
+    height: 32px;
+    width: 32px;
+    background-image: url(/HB/img/hb/xls.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+input.pdf {
+    height: 32px;
+    width: 32px;
+    background-image: url(/HB/img/hb/pdf.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+input.xls {
+    height: 32px;
+    width: 32px;
+    background-image: url(/HB/img/hb/xls.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+button.search {
+    height: 25px;
+    width: 25px;
+    background-image: url(/HB/img/hb/search.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}

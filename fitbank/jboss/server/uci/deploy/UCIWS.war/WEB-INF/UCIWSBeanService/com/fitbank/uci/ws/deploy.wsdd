@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- Use this file to deploy some handlers/chains and services      --><!-- Two ways to do this:                                           --><!--   java org.apache.axis.client.AdminClient deploy.wsdd          --><!--      after the axis server is running                          --><!-- or                                                             --><!--   java org.apache.axis.utils.Admin client|server deploy.wsdd   --><!--      from the same directory that the Axis engine runs         --><deployment xmlns="http://xml.apache.org/axis/wsdd/" xmlns:java="http://xml.apache.org/axis/wsdd/providers/java">
+
+  <!-- Services from UCIWSBeanService WSDL service -->
+
+  <service name="UCIWSBean" provider="java:RPC" style="wrapped" use="literal">
+      <parameter name="wsdlTargetNamespace" value="http://ws.uci.fitbank.com"/>
+      <parameter name="wsdlServiceElement" value="UCIWSBeanService"/>
+      <parameter name="schemaQualified" value="http://ws.uci.fitbank.com"/>
+      <parameter name="wsdlServicePort" value="UCIWSBean"/>
+      <parameter name="className" value="com.fitbank.uci.ws.UCIWSBean"/>
+      <parameter name="wsdlPortType" value="UCIWSBean"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <operation xmlns:operNS="http://ws.uci.fitbank.com" xmlns:retNS="http://ws.uci.fitbank.com" xmlns:rtns="http://www.w3.org/2001/XMLSchema" name="processXML" qname="operNS:processXML" returnQName="retNS:processXMLReturn" returnType="rtns:string" soapAction="">
+        <parameter xmlns:pns="http://ws.uci.fitbank.com" xmlns:tns="http://www.w3.org/2001/XMLSchema" qname="pns:pParam" type="tns:string"/>
+      </operation>
+      <parameter name="allowedMethods" value="processXML"/>
+
+  </service>
+</deployment>

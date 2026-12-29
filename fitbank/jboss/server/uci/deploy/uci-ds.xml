@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datasources>
+  <local-tx-datasource>
+    <jndi-name>jdbc/UCIDS</jndi-name>
+    <use-java-context>false</use-java-context>
+    <connection-url>jdbc:oracle:thin:@10.11.10.150:1521:orcl</connection-url>
+    <user-name>FITCOMPASS</user-name>
+    <password>Bx0rPhaqwPeER3inYtTk</password>
+    <driver-class>oracle.jdbc.driver.OracleDriver</driver-class>
+    <min-pool-size>50</min-pool-size>
+    <max-pool-size>100</max-pool-size>
+    <idle-timeout-minutes>0</idle-timeout-minutes>
+    <metadata>
+      <type-mapping>Oracle</type-mapping>
+    </metadata>
+  </local-tx-datasource>
+</datasources>

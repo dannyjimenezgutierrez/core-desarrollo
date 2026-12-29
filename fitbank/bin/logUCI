@@ -1,0 +1,2 @@
+#!/bin/sh
+tail -F ~/jboss/server/uci/log/start.log "$@"

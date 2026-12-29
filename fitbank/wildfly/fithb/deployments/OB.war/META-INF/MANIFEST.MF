@@ -1,0 +1,43 @@
+Manifest-Version: 1.0
+SCM-Revision: 427166ce66e0+CambiosHB-29octubre.patch
+Archiver-Version: Plexus Archiver
+Built-By: heccer
+Class-Path: frontend-3.3-SNAPSHOT-classes.jar backend-base-3.3-SNAPSHO
+ T.jar webpages-3.3-SNAPSHOT.jar bean-properties-3.3-SNAPSHOT.jar jeri
+ cho-html-3.3.jar schema-utils-2.01.067.118-1.jar ojdbc6-11.2.0.2.0.ja
+ r pdfbox-1.4.0.jar fontbox-1.4.0.jar jempbox-1.4.0.jar parboiled-0.9.
+ 7.2.jar pdf-tools-1.0.jar webpages-utils-3.3-SNAPSHOT.jar common-2.15
+ .jar commons-configuration-1.10.jar commons-email-1.3.3.jar tika-core
+ -1.7.jar tika-parsers-1.7.jar vorbis-java-tika-0.6.jar netcdf-4.2.20.
+ jar unidataCommon-4.2.20.jar jcip-annotations-1.0.jar jmatio-1.0.jar 
+ apache-mime4j-core-0.7.2.jar apache-mime4j-dom-0.7.2.jar commons-comp
+ ress-1.8.1.jar xz-1.5.jar bcmail-jdk15-1.45.jar bcprov-jdk15-1.45.jar
+  poi-scratchpad-3.11.jar tagsoup-1.2.1.jar asm-debug-all-4.1.jar isop
+ arser-1.0.2.jar aspectjrt-1.8.0.jar metadata-extractor-2.6.2.jar xmpc
+ ore-5.1.2.jar boilerpipe-1.1.0.jar rome-1.0.jar jdom-1.0.jar vorbis-j
+ ava-core-0.6.jar juniversalchardet-1.0.3.jar jhighlight-1.0.jar java-
+ libpst-0.8.1.jar serializer-2.7.2.jar dto-2.5.12.jar enums-1.3.jar ja
+ sperreports-5.0.0.jar commons-digester-2.1.jar itext-2.1.7.jar bcmail
+ -jdk14-138.jar bcprov-jdk14-138.jar bctsp-jdk14-1.38.jar bcprov-jdk14
+ -1.38.jar bcmail-jdk14-1.38.jar jcommon-1.0.16.jar jfreechart-1.0.13.
+ jar castor-1.2.jar poi-ooxml-3.7.jar poi-3.7.jar poi-ooxml-schemas-3.
+ 7.jar geronimo-stax-api_1.0_spec-1.0.jar dom4j-1.6.1.jar jackson-core
+ -2.0.5.jar jackson-databind-2.0.5.jar jackson-annotations-2.0.5.jar j
+ sgenerator-1.1.jar js-1.7R3.jar scanner-server-1.0.jar pdf-merger-1.0
+ .jar jai-codec-1.1.3.jar jai-core-1.1.3.jar tango-icon-theme-0.8.90.j
+ ar jetty-server-7.0.0.RC6.jar jetty-continuation-7.0.0.RC6.jar jetty-
+ http-7.0.0.RC6.jar jetty-io-7.0.0.RC6.jar jetty-util-7.0.0.RC6.jar se
+ rializacion-1.1.jar util-1.3.jar kryo-2.24.0.jar minlog-1.2.jar objen
+ esis-2.1.jar kryo-serializers-0.27.jar mobiledetect-1.1.1.jar commons
+ -beanutils-1.8.3.jar commons-logging-1.1.3.jar commons-codec-1.10.jar
+  commons-collections-3.2.1.jar commons-fileupload-1.3.1.jar commons-h
+ ttpclient-3.1.jar commons-io-1.4.jar commons-lang-2.6.jar ehcache-1.2
+ .3.jar json-lib-2.3-jdk15.jar ezmorph-1.0.6.jar lombok-1.14.8.jar eta
+ gflt-1.1.jar backend-uci-3.3-SNAPSHOT.jar detailreport-3.3-SNAPSHOT.j
+ ar menujson-1.1.jar security-utils-2.0.jar persistence-base-2.01.067.
+ 118-1.jar uciclient-2.3.1.jar ucicommon-2.3.1.jar soap-2.3.1.jar slf4
+ j-log4j12-1.7.21.jar slf4j-api-1.7.10.jar
+Created-By: Apache Maven 3.2.5
+Build-Jdk: 1.8.0_91
+SCM-Branch: UNKNOWN
+

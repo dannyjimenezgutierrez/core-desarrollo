@@ -1,0 +1,28 @@
+#!/bin/sh
+
+INSTANCIA=$1
+PUERTO=$2
+EXTRA=$3
+export JBOSS_HOME=~/jboss
+
+if [ "x$4" = "x" ]; then
+        JAVA_OPTS=""
+        export JAVA_OPTS
+else
+        JAVA_OPTS=$4
+        export JAVA_OPTS
+fi
+
+if [ -d $JBOSS_HOME/server/$INSTANCIA ]; then
+   mkdir -p $JBOSS_HOME/server/$INSTANCIA/log
+   mkdir -p $JBOSS_HOME/server/$INSTANCIA/tmp
+fi
+
+nohup $JBOSS_HOME/bin/run.sh -c $INSTANCIA -b 0.0.0.0 -Djboss.service.binding.set=ports-$PUERTO -Dfitbank.log.path="$JBOSS_HOME/server/$INSTANCIA/log/" $EXTRA > $JBOSS_HOME/server/$INSTANCIA/log/start.log -Dfit.properties.path="/FitBank/properties/" &
+
+echo $! > $JBOSS_HOME/server/$INSTANCIA/tmp/pid
+
+sleep 1
+
+echo Iniciando... Logs escritos en "$JBOSS_HOME/server/$INSTANCIA/log/start.log"
+

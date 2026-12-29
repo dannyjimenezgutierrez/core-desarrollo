@@ -1,0 +1,61 @@
+/********************************************
+ * LISTA VALORES
+ ********************************************/
+.list-of-values-lista {
+    position: absolute;
+    z-index: 511;
+    border: 1px outset #666;
+    background: #ffd;
+}
+
+.list-of-values-anterior,.list-of-values-siguiente {
+    padding: 2px;
+    background: #bcd;
+    text-align: center;
+    cursor: pointer;
+    font-size: x-small;
+}
+
+.list-of-values-tabla {
+    border-collapse: collapse;
+}
+
+.list-of-values-tabla thead {
+    background: #ccc;
+}
+
+.list-of-values-tabla thead td {
+    font-size: 9px;
+    font-weight: bold;
+    text-align: left;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+.list-of-values-tabla thead input {
+    height: auto;
+}
+
+.list-of-values-tabla tbody td {
+    border: 0;
+    cursor: pointer;
+    padding: 2px 4px;
+}
+
+.list-of-values-tr-selected {
+    background: #cff;
+}
+
+.list-of-values-tr-unselected {
+    background: #ffd;
+}
+
+.list-of-values-tabla tbody tr:hover,.list-of-values-tabla tbody tr.seleccionado {
+    background: #cff;
+}
+
+.list-of-values-button {
+    background: transparent;
+    border: 0;
+}
+

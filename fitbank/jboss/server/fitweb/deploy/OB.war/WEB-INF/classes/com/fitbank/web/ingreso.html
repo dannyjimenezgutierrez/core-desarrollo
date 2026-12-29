@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta charset="UTF-8" />
+        <meta http-equiv="Cache-Control" content="no-cache" />
+        <meta name="viewport" content="width=device-width, user-scalable=no"/>
+        <meta name="mobile-web-app-capable" content="yes"/>
+        <title>Ingreso</title>
+        <link rel="stylesheet" href="css/mensajes.css" type="text/css" />
+        <link rel="stylesheet" href="css/nprogress.css" type="text/css" />
+        <link rel="shortcut icon" sizes="196x196" href="img/ic_launcher.png">
+        <script src="js/lib/prototype.js" type="text/javascript"></script>
+        <script src="js/include.js?fitbank.ingreso,lib.css3hacks,fitbank.m" type="text/javascript"></script>
+    </head>
+    <body onunload="/* Necesario para forzar recarga */">
+        <h1>Ingreso</h1>
+        <form id="ingreso" autocomplete="off" action="" style="display: none;">
+            <p>Por favor digite su usuario y contraseña a continuación para ingresar al sistema:</p>
+            <div class="wrap_opciones">
+                <a href="#" id="mas_opciones" onclick="return false;">más opciones</a>
+                <div id="opciones" style="display: none">
+                    <input type="checkbox" name="cierre" id="cierre" /> <label for="cierre">Forzar cierre de sesiones activas</label>
+                    <input type="checkbox" name="useKeypad" id="useKeypad" /> <label for="useKeypad">Usar Keypad</label>
+                    <input type="checkbox" name="officeBanking" id="officeBanking" /> <label for="officeBanking">Usuario de Office Banking</label>
+                </div>
+            </div>
+            <label><img src="img/i001.png" /></label>
+            <input type="text" autocomplete="off" />
+            <div id="imagen"></div>
+            <input type="submit" id="showImage" value="Próximo paso" onclick="return false;" style="display: none" />
+            <label style="display: none"><img src="img/i004.png" /></label>
+            <input type="text" autocomplete="off" style="display: none"/>
+            <span id="claveImagen">
+                <label><img src="img/i002.png" /></label>
+                <input type="password" autocomplete="off" />
+                <p><button type="submit" value="Ingresar">Ingresar</button></p>
+            </span>
+            <div id="links" style="display: none;">
+                <p><a href="recuperar.html">Olvidó su contraseña?</a></p>
+                <p><a href="solicitud.html">Solicitud de ingreso</a></p>
+            </div>
+        </form>
+        <div id="activa" style="display: none;">
+            <p>Ya existe una sesión activa. Si quiere ingresar nuevamente por favor cierre esta sesión.</p>
+            <button id="forzar">Forzar cierre</button>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Created-By: Apache Maven
+Built-By: santiago
+Build-Jdk: 1.6.0_45
+SCM-Branch: UNKNOWN
+SCM-Revision: 6196de9b1e3a+Incidencia-0012875.patch+Incidencia-0013099
+ .patch+Incidencia-0013105.patch+Incidencia-0013106.patch+Incidencia-0
+ 013108.patch+Incidencia-0013128.patch
+Class-Path: common-2.10.jar dto-2.3.jar enums-1.0.jar jsgenerator-1.0.
+ jar js-1.7R3.jar util-1.1.jar commons-beanutils-1.8.0.jar commons-cod
+ ec-1.4.jar hbcommon-2.7.jar hibernate-commons-annotations-3.2.0.Final
+ .jar commons-collections-3.2.1.jar commons-configuration-1.6.jar comm
+ ons-logging-1.1.1.jar commons-digester-2.0.jar commons-beanutils-core
+ -1.8.0.jar commons-httpclient-3.1.jar commons-io-1.4.jar commons-lang
+ -2.4.jar activation-1.0.2.jar commons-email-1.2.jar serializer-2.7.1.
+ jar jmimemagic-0.1.2.jar oro-2.0.8.jar poi-3.7.jar poi-ooxml-3.7.jar 
+ poi-ooxml-schemas-3.7.jar geronimo-stax-api_1.0_spec-1.0.jar dom4j-1.
+ 6.1.jar pauthorizations-2.01.067.088.jar persistence-base-2.01.067.08
+ 8.jar pchannels-2.01.067.088.jar pgeneral-2.01.067.088.jar psecurity-
+ 2.01.067.088.jar uciserver-2.2.2-classes.jar uciFIT-2.2.2.jar facadec
+ lient-2.0.jar fitclient-2.0.jar ucicalendar-2.2.2.jar ucichannels-2.2
+ .2.jar uciclient-2.2.2.jar ucicommon-2.2.2.jar ucicore-2.2.2.jar ucis
+ ms-2.2.2.jar comm-3.0.jar fitcom-2.0.jar avalon-framework-4.1.3.jar f
+ op-0.20.5rc2.jar jasper-2.0.jar ucifile-2.2.2.jar ucimqseries-2.2.2.j
+ ar mq-1.0.jar mqjms-1.0.jar ucitcp-2.2.2.jar ucitransport-2.2.2.jar u
+ ciudp-2.2.2.jar uciwsclient-2.2.2.jar jaxrpc-api-1.0.jar saaj-api-1.0
+ .jar axis-1.4.jar stax-api-1.0.1.jar security-2.3.2.jar maintenance-2
+ .3.2.jar images-2.3.2.jar scanner-client-1.0.jar jsch-0.1.8.jar scann
+ er-server-1.0.jar pdf-merger-1.0.jar jai-codec-1.1.3.jar jai-core-1.1
+ .3.jar tango-icon-theme-0.8.90.jar jsane-base-0.8.jar jsane-net-0.8.j
+ ar jetty-server-7.0.0.RC6.jar jetty-continuation-7.0.0.RC6.jar jetty-
+ http-7.0.0.RC6.jar jetty-io-7.0.0.RC6.jar jetty-util-7.0.0.RC6.jar sw
+ ing-layout-1.0.3.jar twain-1.0.jar pdfbox-1.4.0.jar fontbox-1.4.0.jar
+  jempbox-1.4.0.jar processor-2.3.2.jar ejb-2.1.jar lombok-0.10.0.jar 
+ security-utils-2.0.jar ptransaction-2.01.067.088.jar hibernate-core-4
+ .1.2.jar antlr-2.7.6.jar jboss-transaction-api_1.1_spec-1.0.0.Final.j
+ ar hibernate-jpa-2.0-api-1.0.1.Final.jar javassist-3.15.0-GA.jar hibe
+ rnate-commons-annotations-4.0.1.Final.jar bpm-client-2.2.1.jar psolic
+ itude-2.01.067.088.jar query-2.3.2.jar jasperreports-3.7.6.jar itext-
+ 2.1.7.jar bcmail-jdk14-138.jar bcprov-jdk14-138.jar bctsp-jdk14-1.38.
+ jar bcprov-jdk14-1.38.jar bcmail-jdk14-1.38.jar json-lib-2.3-jdk15.ja
+ r ezmorph-1.0.6.jar juel-impl-2.2.4.jar juel-api-2.2.4.jar server-2.0
+ .2-classes.jar bpm-commands-2.2.1.jar bpm-rules-2.2-20130510.061207-3
+ .jar jxl-2.4.2.jar jxls-reader-0.9.6.jar commons-jexl-1.1.jar antlr-r
+ untime-3.1.1.jar stringtemplate-3.2.jar drools-api-5.0.1.jar drools-c
+ ompiler-5.0.1.jar janino-2.5.15.jar drools-core-5.0.1.jar joda-time-1
+ .6.jar drools-decisiontables-5.0.1.jar drools-templates-5.0.1.jar cor
+ e-3.4.2.v_883_R34x.jar mvel2-2.0.10.jar bpm-generate-2.2.1.jar author
+ izations-2.0-SNAPSHOT.jar financial-2.0-SNAPSHOT.jar paccountant-2.01
+ .067.088.jar pinvest-2.01.067.088.jar ploan-2.01.067.088.jar preceive
+ -2.01.067.088.jar pperson-2.01.067.088.jar general-2.0-SNAPSHOT.jar b
+ alance-2.0-SNAPSHOT.jar pfinancial-2.01.067.088.jar preports-2.01.067
+ .088.jar pview-2.01.067.088.jar reports-2.3.2.jar asm-1.5.3.jar groov
+ y-all-1.7.0.jar uci-2.0-SNAPSHOT.jar security-2.0-SNAPSHOT.jar axis2-
+ saaj-api-1.4.1.jar axiom-api-1.2.7.jar axiom-impl-1.2.7.jar axiom-dom
+ -1.2.7.jar wstx-asl-3.2.4.jar saaj-impl-1.3.1.jar saaj-api-1.3.jar uc
+ iswift-2.2.2.jar swift-fields-5.2.jar wife-5.2.jar ppayroll-2.01.067.
+ 088.jar client-invoke-1.0.jar core-1.0.jar bpm-2.0-SNAPSHOT.jar bpm-l
+ ib-2.2.1.jar jbpm-api-4.3.jar jbpm-bpmn-4.3.jar bsh-2.0b4.jar jbpm-db
+ -4.3.jar hsqldb-1.8.0.7.jar mysql-connector-java-5.0.8.jar postgresql
+ -8.3-603.jdbc3.jar jbpm-jpdl-4.3.jar jbpm-log-4.3.jar person-2.0-SNAP
+ SHOT.jar view-2.0-SNAPSHOT.jar batch-2.0-SNAPSHOT.jar solicitude-2.0-
+ SNAPSHOT.jar ptrade-2.01.067.088.jar pinaustro-1.0.jar term-2.0-SNAPS
+ HOT.jar installment-2.0-SNAPSHOT.jar serializacion-1.0.jar pterm-2.01
+ .067.088.jar opencsv-2.1.jar httpclient-4.1.jar httpcore-4.1.jar ojdb
+ c6-11.2.0.2.0.jar mail-1.4.4.jar jcommon-1.0.2.jar jfreechart-1.0.13.
+ jar oc4j-10.1.3.jar soap-2.3.jar jboss-logging-3.1.0.GA.jar
+

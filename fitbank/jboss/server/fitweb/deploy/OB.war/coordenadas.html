@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta charset="UTF-8" />
+        <title>Ingreso de coordenadas</title>
+        <link rel="stylesheet" href="css/mensajes.css" type="text/css" />
+        <script src="js/lib/prototype.js" type="text/javascript"></script>
+        <script src="js/include.js?fitbank.coordenadas,lib.css3hacks" type="text/javascript"></script>
+    </head>
+    <body onunload="">
+        <h1>Ingreso de coordenadas</h1>
+        <img src="img/progreso.gif" class="ingreso-progreso" id="progreso" alt="cargando"/>
+        <p id="mensajes" style="display: none;"></p>
+        <div id="wrapper" style="display: none;">
+            <p class="titulo">Ingrese las coordenadas solicitadas.</p>
+            <form id="frmcoordenadas" autocomplete="off" action="">
+                <label id="lbltokens" class="tokenscoordenadas"></label>
+                <input type="password" autocomplete="off" name="coordenadas"/>
+                <input type="submit" value="Continuar" />
+            </form>
+        </div>
+    </body>
+</html>

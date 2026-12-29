@@ -1,0 +1,33 @@
+/********************************************
+ * VENTANA
+ ********************************************/
+
+.ventana {
+    background: #EEE;
+    height: 100%;
+    width: 100%;
+    display: block;
+    position: absolute !important;
+    z-index: 500;
+    padding: 0;
+    -webkit-transform: scale(0);
+    opacity: 0;
+    transition: all 0.2s ease-out;
+    box-shadow: 0 0 25px black;
+}
+
+.ventana.visible {
+    -webkit-transform: scale(1);
+    opacity: 1;
+}
+
+.ventana-fondo {
+    display: none;
+}
+
+.ventana .contenido {
+    border-top: 0;
+    overflow: auto;
+    padding: 58px 0 10px;
+}
+

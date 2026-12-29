@@ -1,0 +1,5 @@
+<% for(var i = 0; i < tran.length; i++) { %>
+    <div class="<%= tran[i].subsistema + tran[i].transaccion %>">
+        <span class="tag subsistema"><%= tran[i].subsistema %></span><span class="tag transaccion"><%= tran[i].transaccion %></span><span class="tag nombre"><%= tran[i].nombre %></span>
+    </div>
+<% } %>

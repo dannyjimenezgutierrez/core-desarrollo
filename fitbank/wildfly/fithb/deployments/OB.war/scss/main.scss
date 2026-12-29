@@ -1,0 +1,25 @@
+@CHARSET "UTF-8";
+
+@import "../css/calendar.css";
+@import "../css/css-form-elements.css";
+@import "../css/datepicker.css";
+@import "../css/snap.css";
+@import "../css/nprogress.css";
+@import "../css/jquery-calculator.css";
+
+@import "variables";
+
+@import "entorno";
+@import "barra";
+@import "ventana";
+@import "web-page";
+@import "tabs";
+@import "menu";
+@import "listavalores";
+@import "calculadora";
+@import "estilo";
+@import "formulario";
+@import "tooltips";
+
+/* Siempre importar al final */
+@import "client-override";

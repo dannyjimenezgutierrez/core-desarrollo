@@ -1,0 +1,30 @@
+Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Created-By: Apache Maven
+Built-By: heccer
+Build-Jdk: 1.6.0_31
+SCM-Branch: UNKNOWN
+SCM-Revision: 768730f2650a+
+Class-Path: backend-base-3.1.8-SNAPSHOT.jar webpages-3.1.8-SNAPSHOT.ja
+ r bean-properties-3.1.8-SNAPSHOT.jar jericho-html-3.2.jar schema-util
+ s-2.01.067.091.jar ojdbc6-11.2.0.2.0.jar pdfbox-1.4.0.jar fontbox-1.4
+ .0.jar jempbox-1.4.0.jar parboiled-0.9.7.2.jar webpages-utils-3.1.8-S
+ NAPSHOT.jar common-2.2-20120531.161051-15.jar commons-configuration-1
+ .6.jar activation-1.0.2.jar mail-1.4.4.jar commons-email-1.2.jar soap
+ -2.3.jar serializer-2.7.1.jar poi-3.7.jar poi-ooxml-3.7.jar poi-ooxml
+ -schemas-3.7.jar geronimo-stax-api_1.0_spec-1.0.jar dom4j-1.6.1.jar e
+ nums-1.0.jar jsgenerator-1.0.jar js-1.7R3.jar scanner-server-1.0.jar 
+ pdf-merger-1.0.jar jai-codec-1.1.3.jar jai-core-1.1.3.jar tango-icon-
+ theme-0.8.90.jar jetty-server-7.0.0.RC6.jar jetty-continuation-7.0.0.
+ RC6.jar jetty-http-7.0.0.RC6.jar jetty-io-7.0.0.RC6.jar jetty-util-7.
+ 0.0.RC6.jar serializacion-1.0.jar util-1.1.jar commons-beanutils-1.8.
+ 0.jar commons-logging-1.1.1.jar commons-codec-1.4.jar commons-collect
+ ions-3.2.1.jar commons-fileupload-1.1.1.jar commons-httpclient-3.1.ja
+ r commons-io-1.4.jar commons-lang-2.4.jar ehcache-1.2.3.jar json-lib-
+ 2.3-jdk15.jar ezmorph-1.0.6.jar lombok-0.10.0.jar backend-uci-3.1.8-S
+ NAPSHOT.jar dto-2.0.jar menujson-1.0.jar security-utils-2.0.jar hbcom
+ mon-2.1.jar hibernate-core-3.3.1.GA.jar antlr-2.7.6.jar jta-1.0.1B.ja
+ r persistence-base-2.01.067.091.jar uciclient-2.0.jar ucicommon-2.0.j
+ ar pchannels-2.01.067.054-1.jar jmimemagic-0.1.2.jar oro-2.0.8.jar et
+ agflt-1.1.jar slf4j-log4j12-1.5.2.jar slf4j-api-1.5.2.jar
+

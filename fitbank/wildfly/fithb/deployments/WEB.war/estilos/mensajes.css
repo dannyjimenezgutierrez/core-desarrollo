@@ -1,0 +1,57 @@
+* {
+    font-family: Arial, Helvetica, FreeSans, "Liberation Sans",
+        "Nimbus Sans L", sans-serif;
+}
+
+html {
+    background-color: #fff;
+    padding: 50px;
+}
+
+body {
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+    border: 1px solid #666;
+    background: no-repeat #ccc center 25px;
+    background-image: var(logo);
+}
+
+h1 {
+    margin: 0 0 5px 0;
+    padding: 5px;
+    background: #69c;
+    color: white;
+    text-align: center;
+}
+
+form, p {
+    padding: 10px;
+    text-align: center;
+}
+
+p.error {
+    background: red;
+    color: yellow;
+    font-size: large;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    margin-bottom: 5px;
+    margin-left: 185px;
+}
+
+label + input {
+    margin-left: 0;
+    width: 175px;
+}
+
+label {
+    float: left;
+    width: 175px;
+    padding-right: 10px;
+    text-align: right;
+}
+

@@ -1,0 +1,36 @@
+Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Created-By: Apache Maven
+Built-By: Rober
+Build-Jdk: 1.6.0_45
+SCM-Branch: UNKNOWN
+SCM-Revision: 430b17d14815+identityprotect-web
+Class-Path: frontend-3.2-SNAPSHOT-classes.jar backend-base-3.2-SNAPSHO
+ T.jar webpages-3.2-SNAPSHOT.jar bean-properties-3.2-SNAPSHOT.jar jeri
+ cho-html-3.2.jar schema-utils-2.01.067.094-2-SNAPSHOT.jar ojdbc6-11.2
+ .0.2.0.jar pdfbox-1.4.0.jar fontbox-1.4.0.jar jempbox-1.4.0.jar parbo
+ iled-0.9.7.2.jar webpages-utils-3.2-SNAPSHOT.jar common-2.11.jar comm
+ ons-configuration-1.6.jar commons-digester-2.0.jar commons-beanutils-
+ core-1.8.0.jar activation-1.0.2.jar mail-1.4.4.jar commons-email-1.2.
+ jar soap-2.3.jar serializer-2.7.1.jar jmimemagic-0.1.2.jar oro-2.0.8.
+ jar poi-3.7.jar poi-ooxml-3.7.jar poi-ooxml-schemas-3.7.jar geronimo-
+ stax-api_1.0_spec-1.0.jar dom4j-1.6.1.jar enums-1.0.jar jsgenerator-1
+ .0.jar js-1.7R3.jar scanner-server-1.0.jar pdf-merger-1.0.jar jai-cod
+ ec-1.1.3.jar jai-core-1.1.3.jar tango-icon-theme-0.8.90.jar jetty-ser
+ ver-7.0.0.RC6.jar jetty-continuation-7.0.0.RC6.jar jetty-http-7.0.0.R
+ C6.jar jetty-io-7.0.0.RC6.jar jetty-util-7.0.0.RC6.jar serializacion-
+ 1.0.jar util-1.0.jar mobiledetect-1.1.0.jar commons-beanutils-1.8.0.j
+ ar commons-logging-1.1.1.jar commons-codec-1.4.jar commons-collection
+ s-3.2.1.jar commons-fileupload-1.1.1.jar commons-httpclient-3.1.jar c
+ ommons-io-1.4.jar commons-lang-2.4.jar ehcache-1.2.3.jar json-lib-2.3
+ -jdk15.jar ezmorph-1.0.6.jar lombok-1.12.6.jar backend-uci-3.2-SNAPSH
+ OT.jar detailreport-3.2-SNAPSHOT.jar dto-2.4-20140409.224528-21.jar m
+ enujson-1.0.jar security-utils-2.0.jar hbcommon-2.9-20141030.183522-1
+ 4.jar hibernate-core-4.1.2.jar antlr-2.7.6.jar jboss-logging-3.1.0.GA
+ .jar jboss-transaction-api_1.1_spec-1.0.0.Final.jar hibernate-jpa-2.0
+ -api-1.0.1.Final.jar javassist-3.15.0-GA.jar hibernate-commons-annota
+ tions-4.0.1.Final.jar hibernate-commons-annotations-3.2.0.Final.jar p
+ ersistence-base-2.01.067.094-2-SNAPSHOT.jar uciclient-2.3-20141114.20
+ 2654-36.jar ucicommon-2.3-20141114.202652-36.jar pchannels-2.01.067.0
+ 92.jar etagflt-1.1.jar slf4j-log4j12-1.5.2.jar slf4j-api-1.5.2.jar
+

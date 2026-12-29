@@ -1,0 +1,152 @@
+body {
+    margin: 0px;
+    font-family:sans-serif;
+}
+
+pre {
+    margin: 0px;
+}
+
+section {
+    display: none;
+}
+
+section.visible {
+    display: block;
+}
+
+h1 {
+    margin: 0px;
+    color: #746F6F;
+    padding: 4px 10px;
+    text-align: left;
+    font-size: 16px;
+    background: #DDD;
+    border-bottom: 1px solid #CBCBCB;
+}
+
+h1:hover {
+    color: white;
+    background: #43455A;
+    cursor: pointer;
+}
+
+h1:active {
+    color: #FFF;
+    background: #9ab;
+}
+
+h1.abierto {
+    color: #FFF;
+    background: #43455A;
+    border-bottom: none;
+}
+
+h1.cerrado {
+    color: #FFF;
+    background: #bbb;
+    border-bottom: 1px solid #CBCBCB;
+}
+
+h2 {
+    color: #FFF;
+    margin: 0px;
+    font-size: 16px;
+    text-align: center;
+    padding: 10px;
+    background: #6D7B94;
+    border-bottom: 1px solid #4F5D77;
+}
+
+h3 {
+    color: #359881;
+    font-size: 15px;
+    margin: 0px;
+    padding: 10px 15px;
+    background: #F4F4F4;
+    border-bottom: 1px solid #D3D3D3;
+}
+
+h4 {
+    color: #556B2F;
+    font-size: 14px;
+    margin: 0px;
+    padding: 10px 15px;
+}
+
+h5 {
+    margin: 0px;
+    color: #C57812;
+    padding: 0px 30px;
+    font-size: 12px;
+}
+
+p {
+    color: #FFF;
+    margin: 0px;
+    padding: 10px;
+    font-size: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.table {
+    padding: 15px 0px;
+    border-bottom: 1px solid #D0D0D0;
+}
+
+.table:nth-child(even) {background: #F4F4F4}
+.table:nth-child(odd) {background: #FFF}
+
+table {
+    margin: 10px 30px;
+    background: #FFF;
+    border-collapse: collapse;
+    padding: 0px 30px;
+}
+
+thead {
+    color: #333;
+    font-weight: bold;
+    background: #fff;
+    border-bottom: 2px solid #DDD;
+}
+
+td, th {
+    color: #333;
+    font-size: 13px;
+    border: 1px solid #DDD;
+    padding: 0.25em;
+}
+
+td.new {
+    background: #F9F9F9;
+}
+
+td.changed {
+    background: #eef;
+}
+
+td.removed {
+    background: #fee;
+    color: #bbb;
+}
+
+.arrow-down {
+   width: 0;
+  height: 0;
+  border-left: 5px solid rgba(0, 0, 0, 0);
+  border-right: 5px solid rgba(0, 0, 0, 0);
+  border-top: 8px solid #ABABAB;
+  display: inline-block;
+  float: right;
+  margin: 5px;
+}
+
+.respuesta_ok {
+    background: #1D8E52;
+}
+
+.respuesta_error {
+    background: #941A1A;
+}

@@ -1,0 +1,42 @@
+Manifest-Version: 1.0
+SCM-Revision: cf973eb2b709+
+Archiver-Version: Plexus Archiver
+Built-By: heccer
+Class-Path: backend-base-3.1.14-SNAPSHOT.jar webpages-3.1.14-SNAPSHOT.
+ jar bean-properties-3.1.14-SNAPSHOT.jar jericho-html-3.2.jar schema-u
+ tils-2.01.067.118-1.jar ojdbc6-11.2.0.2.0.jar pdfbox-1.4.0.jar fontbo
+ x-1.4.0.jar jempbox-1.4.0.jar parboiled-0.9.7.2.jar pdf-tools-1.0.jar
+  webpages-utils-3.1.14-SNAPSHOT.jar common-2.16.jar commons-configura
+ tion-1.10.jar commons-email-1.3.3.jar tika-core-1.7.jar tika-parsers-
+ 1.7.jar vorbis-java-tika-0.6.jar netcdf-4.2.20.jar unidataCommon-4.2.
+ 20.jar jcip-annotations-1.0.jar jmatio-1.0.jar apache-mime4j-core-0.7
+ .2.jar apache-mime4j-dom-0.7.2.jar commons-compress-1.8.1.jar xz-1.5.
+ jar bcmail-jdk15-1.45.jar bcprov-jdk15-1.45.jar poi-scratchpad-3.11.j
+ ar tagsoup-1.2.1.jar asm-debug-all-4.1.jar isoparser-1.0.2.jar aspect
+ jrt-1.8.0.jar metadata-extractor-2.6.2.jar xmpcore-5.1.2.jar boilerpi
+ pe-1.1.0.jar rome-1.0.jar jdom-1.0.jar vorbis-java-core-0.6.jar juniv
+ ersalchardet-1.0.3.jar jhighlight-1.0.jar java-libpst-0.8.1.jar seria
+ lizer-2.7.2.jar enums-1.3.jar jasperreports-5.0.0.jar commons-digeste
+ r-2.1.jar itext-2.1.7.jar bcmail-jdk14-138.jar bcprov-jdk14-138.jar b
+ ctsp-jdk14-1.38.jar bcprov-jdk14-1.38.jar bcmail-jdk14-1.38.jar jcomm
+ on-1.0.16.jar jfreechart-1.0.13.jar castor-1.2.jar poi-ooxml-3.7.jar 
+ poi-3.7.jar poi-ooxml-schemas-3.7.jar geronimo-stax-api_1.0_spec-1.0.
+ jar dom4j-1.6.1.jar jackson-core-2.0.5.jar jackson-databind-2.0.5.jar
+  jackson-annotations-2.0.5.jar jsgenerator-1.0.jar js-1.7R3.jar scann
+ er-server-1.0.jar pdf-merger-1.0.jar jai-codec-1.1.3.jar jai-core-1.1
+ .3.jar tango-icon-theme-0.8.90.jar jetty-server-7.0.0.RC6.jar jetty-c
+ ontinuation-7.0.0.RC6.jar jetty-http-7.0.0.RC6.jar jetty-io-7.0.0.RC6
+ .jar jetty-util-7.0.0.RC6.jar serializacion-1.0.jar util-1.1.jar comm
+ ons-beanutils-1.8.3.jar commons-logging-1.1.3.jar commons-codec-1.10.
+ jar commons-collections-3.2.1.jar commons-fileupload-1.3.1.jar common
+ s-httpclient-3.1.jar commons-io-1.4.jar commons-lang-2.6.jar ehcache-
+ 1.2.3.jar json-lib-2.3-jdk15.jar ezmorph-1.0.6.jar lombok-1.14.8.jar 
+ backend-uci-3.1.14-SNAPSHOT.jar detailreport-3.1.14-SNAPSHOT.jar dto-
+ 2.5.9.jar menujson-1.0.jar security-utils-2.2.jar groovy-all-2.4.0.ja
+ r persistence-base-2.01.067.118-1.jar uciclient-2.3.6.jar ucicommon-2
+ .3.6.jar soap-2.3.1.jar etagflt-1.1.jar slf4j-log4j12-1.7.10.jar slf4
+ j-api-1.7.10.jar
+Created-By: Apache Maven 3.2.5
+Build-Jdk: 1.8.0_91
+SCM-Branch: UNKNOWN
+

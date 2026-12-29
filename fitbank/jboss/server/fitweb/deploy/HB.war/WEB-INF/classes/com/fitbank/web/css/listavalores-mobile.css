@@ -1,0 +1,80 @@
+/********************************************
+ * LISTA VALORES
+ ********************************************/
+.list-of-values-lista {;
+    position: absolute;
+    z-index: 511;
+    background: #EEE;
+    box-shadow: 0 0 10px #999;
+    width: 96%;
+    margin: 0% 2% 0% 2%;
+}
+
+.list-of-values-anterior,.list-of-values-siguiente {
+    padding: 2px;
+    background: #bcd;
+    text-align: center;
+    cursor: pointer;
+}
+
+.list-of-values-tabla {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.list-of-values-tabla thead {
+    background: #F5F5F5;
+    border-bottom: 1px solid #C9C9C9;
+}
+
+.list-of-values-tabla thead input {
+    background: #F5F5F5;
+    padding: 0 5px !important;
+    text-align: left;
+}
+
+.list-of-values-tabla thead td {
+    text-align: center;
+    vertical-align: top;
+    white-space: nowrap;
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.list-of-values-tabla thead input {
+    height: auto;
+    width: 100% !important;
+}
+
+.list-of-values-tabla tbody td {
+    border: 0;
+    cursor: pointer;
+    padding: 4px 4px;
+    font-size: 14px;
+}
+
+.list-of-values-tabla tbody tr:nth-child(even) {
+    background: #FFF;
+}
+
+.list-of-values-tr-selected {
+    background: #E3E4EC;
+}
+
+.list-of-values-tr-unselected {
+    background: #EEE;
+}
+
+.list-of-values-tabla tbody tr:hover,.list-of-values-tabla tbody tr.seleccionado {
+    background: #E3E4EC;
+}
+
+.list-of-values-button {
+    background: transparent;
+    border: 0;
+}
+
+table > thead > tr:first-child {
+    background: #323949;
+    color: #F7F7F7;
+}

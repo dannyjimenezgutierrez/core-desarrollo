@@ -1,0 +1,4 @@
+#!/bin/sh
+
+startJboss uci 01 UCI.war "-Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:+AggressiveOpts -XX:+UseFastAccessorMethods -Dorg.jboss.resolver.warning=true -Dsun.rmi.dgc.client.gcInterval=3600000 -Dsun.rmi.dgc.server.gcInterval=3600000"
+

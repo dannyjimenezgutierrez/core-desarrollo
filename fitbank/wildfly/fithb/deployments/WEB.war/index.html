@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>FitBank</title>
+    <meta http-equiv="refresh" content="60;url=html/caducidad.htm">
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+    <link rel="stylesheet" href="estilos/mensajes.css" type="text/css" />
+    <script src="JavaScripts/ingreso.js" type="text/javascript"></script>
+    <script src="../WEB3/js/include.js?fitbank.ingreso" type="text/javascript"></script>
+</head>
+
+<body onload="init()">
+    <h1>Ingreso</h1>
+    <form action="FBSVS" method="post" id="ingreso" name="ingreso">
+        <label for="usuario">Usuario</label>
+        <input type="text" name="usuario" onkeyup="this.value=this.value.toUpperCase();"/>
+        <label for="password">Contrase&ntilde;a</label>
+        <input type="password" name="password" />
+        <input type="submit" value="Entrar" />
+    </form>
+</body>
+
+</html>
+

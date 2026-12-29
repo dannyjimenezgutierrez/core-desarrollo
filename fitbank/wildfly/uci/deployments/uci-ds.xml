@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datasources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ironjacamar.org/schema/datasources_3_0.xsd">
+  <datasource jndi-name="java:/jdbc/UCIDS" pool-name="OracleDS">
+    <connection-url>jdbc:oracle:thin:@192.168.3.192:1521:PRDFIT</connection-url>
+    <connection-property name="v$session.program">FitBank-UCI</connection-property>
+    <driver>oracle</driver>
+    <security>
+      <user-name>fitcqa</user-name>
+      <password>oracle</password>
+    </security>
+                <pool>
+                        <min-pool-size>50</min-pool-size>
+                        <max-pool-size>300</max-pool-size>
+                        <prefill>false</prefill>
+                </pool>
+                <timeout>
+                        <set-tx-query-timeout>false</set-tx-query-timeout>
+                        <blocking-timeout-millis>50000</blocking-timeout-millis>
+                        <idle-timeout-minutes>5</idle-timeout-minutes>
+                        <query-timeout>0</query-timeout>
+                        <use-try-lock>0</use-try-lock>
+                        <allocation-retry>0</allocation-retry>
+                        <allocation-retry-wait-millis>0</allocation-retry-wait-millis>
+                </timeout>
+
+<!-- Estas propiedades pueden usarse para afinar el pool de conexiones a la bdd (opcionales) -->
+    <!--validation>
+      <valid-connection-checker class-name="???">
+        <config-property name="???">???</config-property>
+      </valid-connection-checker>
+      <check-valid-connection-sql>str1234</check-valid-connection-sql>
+      <validate-on-match>true</validate-on-match>
+      <background-validation>true</background-validation>
+      <background-validation-millis>33</background-validation-millis>
+      <use-fast-fail>true</use-fast-fail>
+      <stale-connection-checker class-name="???">
+        <config-property name="???">???</config-property>
+      </stale-connection-checker>
+      <exception-sorter class-name="???">
+        <config-property name="???">???</config-property>
+      </exception-sorter>
+    </validation>
+    <timeout>
+      <blocking-timeout-millis>33</blocking-timeout-millis>
+      <idle-timeout-minutes>33</idle-timeout-minutes>
+      <set-tx-query-timeout />
+      <query-timeout>33</query-timeout>
+      <use-try-lock>33</use-try-lock>
+      <allocation-retry>33</allocation-retry>
+      <allocation-retry-wait-millis>33</allocation-retry-wait-millis>
+      <xa-resource-timeout>???</xa-resource-timeout>
+    </timeout>
+    <statement>
+      <track-statements>true</track-statements>
+      <prepared-statement-cache-size>33</prepared-statement-cache-size>
+      <share-prepared-statements />
+    </statement-->
+
+  </datasource>
+</datasources>

@@ -1,0 +1,476 @@
+<!--
+Title: Tigra Calculator
+URL: http://www.softcomplex.com/products/tigra_calculator/
+Version: 1.0
+Date: 04/14/2003 (mm/dd/yyyy)
+Note: Permission given to use this script in ANY kind of applications if
+   header lines are left unchanged.
+Note: Script consists of two files: calculator.js and calculator.html
+-->
+
+<html>
+    <head>
+        <title>Calculadora</title>
+        <link rel="stylesheet" href="css/entorno.css" type="text/css" />
+  
+    </head>
+	<script src="js/include.js?lib.prototype" type="text/javascript"></script>
+	   
+        
+    <body topmargin="0" marginheight="0" leftmargin="0" marginwidth="0"bgcolor="#BBBBBB" onload="on_Load()" onunload="T.t_load=false">
+    
+        <table align="center">
+            <tr><td><input type="button" onclick="switchCalculators()"  id="calcSwitch"/></td></tr>
+        </table>
+        <form id="financialCalculator" > 
+                <table cellpadding="0" cellpadding="0" border="0" align="center">
+                    <tr> 
+                        <td>Capital:</td>
+                        <td><input type="text" name="Capital" id="Capital" /></td>
+                    </tr>
+                    <tr> 
+                        <td># Meses:</td>
+                        <td><input type="text" name="Months" id="Months"/></td>
+                    </tr>
+                    <tr> 
+                        <td>Interes:</td>
+                        <td><input type="text" name="Interest" id="Interest"/></td>
+                    </tr>
+                    <tr> 
+                        <td>Cuota:</td>
+                        <td><input type="text" name="Quota" id="Quota"/></td>
+                    </tr>
+                
+                </table>
+        </form>
+        
+     
+        <form name="calc" id="calc">
+            <table cellpadding="0" cellpadding="0" border="0" align="center">
+                <tr>
+                    <td align="center">
+                        <input type="text" name="monitor" id="monitor" value="0" size="25" maxlength="25" dir="rtl" onfocus="document.body.focus()" style="border-top:1px solid #4682B4;border-bottom:1px solid #4682B4;border-left:1px solid #4682B4;border-right:1px solid #4682B4;width:170">
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <table cellpadding="0" cellspacing="2" border="0">
+                            <tr align="center">
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/0_1.gif" border="0" alt="7" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/1_1.gif" border="0" alt="8" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/2_1.gif" border="0" alt="9" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/3_1.gif" border="0" alt="divide" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/4_1.gif" border="0" alt="clear" width="30" height="21">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr align="center">
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/5_1.gif" border="0" alt="4" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/6_1.gif" border="0" alt="5" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/7_1.gif" border="0" alt="6" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/8_1.gif" border="0" alt="multiply" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/9_1.gif" border="0" alt="extract square root" width="30" height="21">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr align="center">
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/10_1.gif" border="0" alt="1" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/11_1.gif" border="0" alt="2" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/12_1.gif" border="0" alt="3" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/13_1.gif" border="0" alt="substruct" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/14_1.gif" border="0" alt="show result" width="30" height="21">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr align="center">
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/15_1.gif" border="0" alt="0" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/16_1.gif" border="0" alt="change sign" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/17_1.gif" border="0" alt="decimal point" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>
+                                    <a href="#">
+                                        <img src="img/calculadora/18_1.gif" border="0" alt="add" width="30" height="21">
+                                    </a>
+                                </td>
+                                <td>&nbsp;</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </form>
+        
+        <script language="JavaScript" type="text/javascript">
+
+            var FINANCIAL_CALC_ID = "financialCalculator";
+            var NORMAL_CALC_ID = "calc";
+            var SWITCH_ID = "calcSwitch";
+            var MAGIC_CONSTANT = 1200;
+
+	       function on_Load() {
+	           setScientific();
+	           on_load();
+	           switchCalculators(); //initiate normal calculator
+	       }
+
+	       function switchCalculators() {
+	           var financial = $(FINANCIAL_CALC_ID);
+	           var normal = $(NORMAL_CALC_ID);
+	           if (financial.style.display != 'none') {
+	               normal.show();
+	               financial.hide();
+	               $(SWITCH_ID).value = "Calculadora Financiera";
+	               document.title = "Calculadora Normal";
+	           }
+	           else {
+	               financial.show();
+	               normal.hide();
+
+	               $(SWITCH_ID).value = "Calculadora Normal";
+	               document.title = "Calculadora Financiera";
+	           }
+	           
+	       } 
+	   
+            function setScientific() {
+                var form = $(FINANCIAL_CALC_ID);
+                var inputs = form.getInputs('text');
+
+                for (var i = 0; i < inputs.length; i++) {
+                    var input = inputs[i];
+                    input.onkeyup = keyPressed;
+                }
+                
+            }
+
+            function keyPressed(event) { //eleminate letterns etc.
+                var newstr = event.currentTarget.value;
+                var str = "";
+                do {
+                    str = newstr;
+                    newstr = str.sub(/[^0-9,.]/, '');
+                }
+                while (str != newstr);
+
+                event.currentTarget.value = str;
+                if (str.length == 0)
+                    event.currentTarget.setAttribute('edited', 'false');
+                else {
+                    event.currentTarget.setAttribute('edited', 'true');
+
+                    var vals = checkForEmpties();
+
+                    if (vals.blank == 'Capital') writeNumberToInputField(vals.blank, calculateCapital(vals));
+                    else if (vals.blank == 'Months') writeNumberToInputField(vals.blank, calculateMonths(vals));
+                    else if (vals.blank == 'Quota') writeNumberToInputField(vals.blank, calculateQuota(vals));
+                    else if (vals.blank == 'Interest') writeNumberToInputField(vals.blank, calculateInterest(vals));
+                }
+
+            }
+
+            function writeNumberToInputField(where, number) { //format the result and write it to the specified input field
+                $(where).value = number.toFixed(2);
+            }
+
+            function checkForEmpties() //returns array where values are indexed under the names of inputs. field blank is set(name of blank input) if there is only one blank
+                                        //(null for empty field) - returns null; 
+            {
+                var form = $(FINANCIAL_CALC_ID);
+                var inputs = form.getInputs('text');
+                var ret = Object();
+                
+                for (var i = 0; i < inputs.length; i++) {
+                    var input = inputs[i];
+                    
+                    if (input.value.lenght == 0) {
+                        input.setAttribute('edited', 'false');
+                        ret[input.name] = null;
+                    }
+                    else {
+                        ret[input.name] = parseFloat(input.value);
+                        if (isNaN(ret[input.name])) {
+                            ret[input.name] = null;
+                            input.value = "";
+                            input.setAttribute('edited', 'false');
+                        }
+                    }
+
+                    if (input.readAttribute('edited') == 'false') {
+                        if (ret.blank != null) {
+                            ret.blank = 1; //alert('byl blank'); 
+                        }
+                        else ret.blank = input.name;
+                    }
+                    
+                }
+                if (ret.blank == 1) 
+                    ret.blank = null;
+                return ret;
+            }
+
+            function calculateMonths(obj) {
+                return -Math.log(1 - obj.Capital * (obj.Interest / MAGIC_CONSTANT) / obj.Quota) / Math.log(1 + obj.Interest / MAGIC_CONSTANT);
+            }
+            
+            function calculateQuota(obj) {
+                if (obj.Interest == 0)
+                    return obj.Capital / obj.Months;
+                else
+                    return obj.Capital * (obj.Interest / MAGIC_CONSTANT) / (1 - Math.pow((1 + obj.Interest / MAGIC_CONSTANT), -obj.Months)); 
+            }
+            function calculateInterest(obj) {
+                sube = true;
+                i = 50;
+                inc = 14;
+                do {
+                    var ii = obj.Capital * (i / MAGIC_CONSTANT) / (1 - Math.pow((1 + i / MAGIC_CONSTANT), -obj.Months)) - obj.Quota;
+                    if (sube && ii.toFixed(7) > 0 || !sube && ii.toFixed(7) < 0)
+                        inc -= inc / 2;
+                    if (ii.toFixed(7) > 0) {
+                        sube = false;
+                        i -= inc;
+                    }
+                    else if (ii.toFixed(7) < 0) {
+                        sube = true;
+                        i += inc;
+                    }
+                } while (ii.toFixed(7) != 0 && i != 100)
+                return i;
+            }
+            function calculateCapital(obj) {
+                return MAGIC_CONSTANT * obj.Quota * (1 - Math.pow((1 + obj.Interest / MAGIC_CONSTANT), -obj.Months)) / obj.Interest;
+            }
+            
+                 
+            var arr_zn = ["7","8","9","/","C","4","5","6","*","sqr","1","2","3","-","=","0","z",".","+"],
+            T = self.opener.TCR, a_img = [], i, j, l;
+            function ch_img(v1, v2) {
+                document.images[v1].src = 'img/calculadora/'+v1+'_'+v2+'.gif';
+            }
+            function on_load() {
+                T.TCRmntr('C');
+                T.t_load = true;
+                if(T.control_obj){
+                    if(T.control_obj.value == ''){
+                        from_p = '0';
+                    }else{
+                        from_p = T.control_obj.value;
+                    }
+                }else{
+                    from_p = '0';
+                }
+                $(NORMAL_CALC_ID).elements[0].value = from_p;
+            }
+            function controlTeclasNumeros(e){
+                if (window.event) {
+                    tecla = window.event.keyCode;
+                }else{
+                    tecla = e.charCode;
+                    if(!tecla){
+                        tecla = e.which;
+                    }
+                }
+                if(tecla == 8){//limpiar
+                    T.TCRmntr('C');
+                }else if(tecla > 47 && tecla < 58){//n�meros en teclado
+                    if(tecla == 48){//cero
+                        ch_img(15,0);
+                        T.TCRmntr('0');
+                        setTimeout('ch_img(15,1)',100);
+                    }else if(tecla == 49){//uno
+                        ch_img(10,0);
+                        T.TCRmntr('1');
+                        setTimeout('ch_img(10,1)',100);
+                    }else if(tecla == 50){//dos
+                        ch_img(11,0);
+                        T.TCRmntr('2');
+                        setTimeout('ch_img(11,1)',100);
+                    }else if(tecla == 51){//tres
+                        ch_img(12,0);
+                        T.TCRmntr('3');
+                        setTimeout('ch_img(12,1)',100);
+                    }else if(tecla == 52){//cuatro
+                        ch_img(5,0);
+                        T.TCRmntr('4');
+                        setTimeout('ch_img(5,1)',100);
+                    }else if(tecla == 53){//cinco
+                        ch_img(6,0);
+                        T.TCRmntr('5');
+                        setTimeout('ch_img(6,1)',100);
+                    }else if(tecla == 54){//seis
+                        ch_img(7,0);
+                        T.TCRmntr('6');
+                        setTimeout('ch_img(7,1)',100);
+                    }else if(tecla == 55){//siete
+                        ch_img(0,0);
+                        T.TCRmntr('7');
+                        setTimeout('ch_img(0,1)',100);
+                    }else if(tecla == 56){//ocho
+                        ch_img(1,0);
+                        T.TCRmntr('8');
+                        setTimeout('ch_img(1,1)',100);
+                    }else if(tecla == 57){//nueve
+                        ch_img(2,0);
+                        T.TCRmntr('9');
+                        setTimeout('ch_img(2,1)',100);
+                    }
+                }else if(tecla == 96){//cero
+                    ch_img(15,0);
+                    T.TCRmntr('0');
+                    setTimeout('ch_img(15,1)',100);
+                }else if(tecla == 97){//uno
+                    ch_img(10,0);
+                    T.TCRmntr('1');
+                    setTimeout('ch_img(10,1)',100);
+                }else if(tecla == 98){//dos
+                    ch_img(11,0);
+                    T.TCRmntr('2');
+                    setTimeout('ch_img(11,1)',100);
+                }else if(tecla == 99){//tres
+                    ch_img(12,0);
+                    T.TCRmntr('3');
+                    setTimeout('ch_img(12,1)',100);
+                }else if(tecla == 100){//cuatro
+                    ch_img(5,0);
+                    T.TCRmntr('4');
+                    setTimeout('ch_img(5,1)',100);
+                }else if(tecla == 101){//cinco
+                    ch_img(6,0);
+                    T.TCRmntr('5');
+                    setTimeout('ch_img(6,1)',100);
+                }else if(tecla == 102){//seis
+                    ch_img(7,0);
+                    T.TCRmntr('6');
+                    setTimeout('ch_img(7,1)',100);
+                }else if(tecla == 103){//siete
+                    ch_img(0,0);
+                    T.TCRmntr('7');
+                    setTimeout('ch_img(0,1)',100);
+                }else if(tecla == 104){//ocho
+                    ch_img(1,0);
+                    T.TCRmntr('8');
+                    setTimeout('ch_img(1,1)',100);
+                }else if(tecla == 105){//nueve
+                    ch_img(2,0);
+                    T.TCRmntr('9');
+                    setTimeout('ch_img(2,1)',100);
+                }else if(tecla == 111){//divicion
+                    ch_img(3,0);
+                    T.TCRmntr('/');
+                    setTimeout('ch_img(3,1)',100);
+                    Event.stop(e);
+                }else if(tecla == 13){//igual
+                    ch_img(14,0);
+                    T.TCRmntr('=');
+                    setTimeout('ch_img(14,1)',100);
+                }else if(tecla == 106){//multiplicaci�n
+                    ch_img(8,0);
+                    T.TCRmntr('*');
+                    setTimeout('ch_img(8,1)',100);
+                }else if(tecla == 109 || tecla == 189){//resta
+                    ch_img(13,0);
+                    T.TCRmntr('-');
+                    setTimeout('ch_img(13,1)',100);
+                }else if(tecla == 107 || tecla == 187){//suma
+                    ch_img(18,0);
+                    T.TCRmntr('+');
+                    setTimeout('ch_img(18,1)',100);
+                }else if(tecla == 110 || tecla == 190){//punto
+                    ch_img(17,0);
+                    T.TCRmntr('.');
+                    setTimeout('ch_img(17,1)',100);
+                }else if(tecla > 111 && tecla < 124){//desabilito funciones
+                    if(Prototype.Browser.IE) {
+                        window.event.keyCode=0;
+                        window.event.returnValue = false;
+                    }else {
+                        e.preventDefault();
+                    }
+                    Event.stop(e);
+                }else if(tecla == 27){
+                    window.close();
+                }
+            }
+            for (i = 0; i < document.links.length; i++) {
+                l = document.links[i];
+                l.onmousedown = Function("ch_img(" + i + ",0)")
+                l.onmouseout = Function("ch_img(" + i + ",1)")
+                l.onmouseup = l.onmouseover = Function("ch_img(" + i + ",2)")
+                l.onclick = l.ondblclick = Function("T.TCRmntr('" + arr_zn[i] + "')");
+            }
+            document.onkeydown = controlTeclasNumeros;
+            document.onhelp = function(){
+                event.cancelBubble = true;
+                event.returnValue = false;
+            }
+            
+        
+            
+        </script>
+    </body>
+</html>

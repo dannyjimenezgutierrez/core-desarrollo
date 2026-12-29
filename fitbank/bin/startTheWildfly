@@ -1,0 +1,22 @@
+#!/bin/sh
+
+INSTANCIA=$1
+PUERTO=$2
+EXTRA=$3
+
+#Instancias especificas cargan sus propios properties
+PROPERTIES_PATH="/FitBank/properties/"
+if [ $INSTANCIA = "fithb" ]; then
+    PROPERTIES_PATH="/home/fitbank/FitBank/properties-hb/"
+fi
+JBOSS_HOME=/home/fitbank/wildfly
+WILDFLY_HOME=/home/fitbank/wildfly
+
+nohup $WILDFLY_HOME/bin/standalone.sh -Djboss.server.base.dir=$WILDFLY_HOME/$INSTANCIA -Djboss.socket.binding.port-offset=$PUERTO -Dfitbank.home.path="/FitBank/" -Dfitbank.properties.path=$PROPERTIES_PATH -Dfitbank.log.path="$WILDFLY_HOME/$INSTANCIA/log/" $EXTRA > $WILDFLY_HOME/$INSTANCIA/log/start.log &
+
+echo $! > $WILDFLY_HOME/$INSTANCIA/tmp/pid
+
+sleep 1
+
+echo Iniciando... Logs escritos en "$WILDFLY_HOME/$INSTANCIA/log/start.log"
+

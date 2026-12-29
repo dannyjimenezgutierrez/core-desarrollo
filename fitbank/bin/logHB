@@ -1,0 +1,3 @@
+#!/bin/sh
+
+tail -F ~/jboss7/standalone/log/server.log

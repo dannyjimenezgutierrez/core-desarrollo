@@ -1,0 +1,14 @@
+<div>
+    <table>
+        <tbody>
+            <% inf.valores.eachSlice(4).each(function(g) { %>
+            <tr>
+                <% g.each(function(v) { %>
+                <td><label><%= v.nombre %></label></td>
+                <td><input value="<%= v.valor %>" readonly tabindex="-1" style="width: <%= v.longitud %>px" /></td>
+                <% }); %>
+            </tr>
+            <% }); %>
+        </tbody>
+    </table>
+</div>

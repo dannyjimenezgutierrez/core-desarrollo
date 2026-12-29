@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+    <description>FitBank - CORE Server</description>
+    <display-name>FitBank - CORE Server</display-name>
+    <distributable/>
+
+    <servlet>
+        <servlet-name>StartupServlet</servlet-name>
+        <servlet-class>com.fitbank.server.StartupServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+
+    <servlet>
+        <servlet-name>InformationServlet</servlet-name>
+        <servlet-class>com.fitbank.server.InformationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>InformationServlet</servlet-name>
+        <url-pattern>/FIT</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ReportServlet</servlet-name>
+        <servlet-class>com.fitbank.reports.ReportServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReportServlet</servlet-name>
+        <url-pattern>/FITReport</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        <session-timeout>35</session-timeout>
+    </session-config>
+
+</web-app>

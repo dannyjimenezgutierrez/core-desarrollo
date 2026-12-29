@@ -1,0 +1,16 @@
+#!/bin/sh
+
+INSTANCIA=$1
+export JBOSS_HOME=~/jboss
+
+PID=$(cat $JBOSS_HOME/server/$INSTANCIA/tmp/pid)
+CPIDS=$(pgrep -P $PID)
+#(sleep 33 && kill -KILL $CPIDS &)
+kill -TERM $CPIDS
+echo Esperando a que termine el servidor...
+while ps ef $CPIDS;
+do
+	sleep 1
+done
+echo Listo 
+

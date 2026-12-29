@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<messaging-deployment xmlns="urn:jboss:messaging-activemq-deployment:1.0">
+   <server name="default">
+      <jms-destinations>
+	 <jms-queue name="uciIn">
+	    <entry name="java:/jms/uciIn"/>
+	    <entry name="java:/jboss/exported/jms/uciIn"/>
+         </jms-queue>
+	 <jms-queue name="uciInFit">
+	    <entry name="java:/jms/uciInFit"/>
+	    <entry name="java:/jboss/exported/jms/uciInFit"/>
+         </jms-queue>
+	 <jms-queue name="uciInWeb">
+	    <entry name="java:/jms/uciInWeb"/>
+	    <entry name="java:/jboss/exported/jms/uciInWeb"/>
+         </jms-queue>
+	 <jms-queue name="uciOut">
+	    <entry name="java:/jms/uciOut"/>
+	    <entry name="java:/jboss/exported/jms/uciOut"/>
+         </jms-queue>
+	 <jms-queue name="uciOutFit">
+	    <entry name="java:/jms/uciOutFit"/>
+	    <entry name="java:/jboss/exported/jms/uciOutFit"/>
+         </jms-queue>
+	 <jms-queue name="uciOutWeb">
+	    <entry name="java:/jms/uciOutWeb"/>
+	    <entry name="java:/jboss/exported/jms/uciOutWeb"/>
+         </jms-queue>
+	 <jms-queue name="uciResponses">
+	    <entry name="java:/jms/uciResponses"/>
+	    <entry name="java:/jboss/exported/jms/uciResponses"/>
+         </jms-queue>
+      </jms-destinations>
+   </server>
+</messaging-deployment>
